@@ -1,5 +1,11 @@
 # ReproSense AI
 
+> **Atharva Soundankar's copy of a team project** built for the HealthX Ajyal Hackathon (Department of Health, Abu Dhabi), November 2026. The full commit history is kept, so every contributor's work stays credited.
+>
+> **My part:** the concept and the name; the web app, including the menstrual-cycle and pregnancy views and the logic behind them; and work on the AI agents, retrieval and clinical rules.
+>
+> **Recognition:** no funding was awarded; the panel and Department of Health executives singled out the idea and the interface for praise.
+
 **Understand your body. Recognise the patterns. Take informed action.**
 
 ReproSense is a private health record for women in Abu Dhabi, in Arabic and English. A woman logs her cycle, symptoms,
